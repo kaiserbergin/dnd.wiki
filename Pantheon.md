@@ -1,8 +1,8 @@
 # Good and Lawful Good deities
 
-<center>
-    <img src="./images/avandra.png" width="100">
-</center>
+<div align="center">
+<img src="./images/avandra.png" width="100">
+</div>
 
 **Avandra** – Good Goddess of Change, Luck and Travel, Patron of Halflings. She is revered by rogues, travelers, and merchants, and is the enemy of Zehir, Asmodeus, and Torog.
 
