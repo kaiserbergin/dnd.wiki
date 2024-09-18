@@ -4,19 +4,19 @@
     <img src="./images/dietes/avandra.png" width="100">
 </p>
 
-**Avandra** – Good Goddess of Change, Luck and Travel, Patron of Halflings. She is revered by rogues, travelers, and merchants, and is the enemy of Zehir, Asmodeus, and Torog.
+**Avandra** – Good Goddess of Change, Luck and Travel, Patron of Halflings. She is revered by rogues, travelers, and merchants.
 
 <p align="center">
     <img src="./images/dietes/bahamut.png" width="150">
 </p>
 
-**Bahamut** – Lawful Good God of Justice, Protection and Nobility. Patron of Dragonborn.
+**Bahamut** – Lawful Good God of Justice, Protection and Nobility.
 
 <p align="center">
     <img src="./images/dietes/moradin.png" width="150">
 </p>
 
-**Moradin** – Lawful Good God of Family, Community and Creation (as in smithing). Patron of Dwarves
+**Moradin** – Lawful Good God of Family, Community and Creation (as in smithing).
 
 <p align="center">
     <img src="./images/dietes/pelor.png" width="150">
@@ -54,7 +54,7 @@
     <img src="./images/dietes/melora.png" width="100">
 </p>
 
-**Melora** – Unaligned Goddess of Wilderness, Nature and the Sea
+**Melora** – Unaligned Goddess of Wilderness, Nature and the Sea.
 
 <p align="center">
     <img src="./images/dietes/raven-queen.png" width="100">
@@ -66,30 +66,30 @@
     <img src="./images/dietes/sehanine.png" width="125">
 </p>
 
-**Sehanine** – Unaligned Goddess of Illusion, Love and the Moon. Seasonal God of Autumn and Patron of Elves.
+**Sehanine** – Unaligned Goddess of Illusion, Love and the Moon. Seasonal God of Autumn.
 
 # Evil and Chaotic Evil deities
 
 <p align="center">
-    <img src="./images/dietes/bane.png" width="125">
+    <img src="./images/dietes/bane.png" width="100">
 </p>
 
-**Bane** – Evil God of War and Conquest. Revered by Goblins
+**Bane** – Evil God of War and Conquest.
 
 <p align="center">
-    <img src="./images/dietes/lolth.png" width="125">
+    <img src="./images/dietes/lolth.png" width="100">
 </p>
 
-**Lolth** – Chaotic Evil Goddess of Shadow and Lies. Patron of Drow and their inseparable companions, the spiders.
+**Lolth** – Chaotic Evil Goddess of Shadow and Lies.
 
 <p align="center">
-    <img src="./images/dietes/tiamat.png" width="125">
+    <img src="./images/dietes/tiamat.png" width="100">
 </p>
 
-**Tiamat** – Evil Goddess of Greed and Envy. Patron of the Chromatic Dragons.
+**Tiamat** – Evil Goddess of Greed and Envy.
 
 <p align="center">
-    <img src="./images/dietes/vecna.png" width="125">
+    <img src="./images/dietes/vecna.png" width="100">
 </p>
 
-**Vecna** – Evil God of the Undead and Necromancy. Lord of Secrets
+**Vecna** – Evil God of the Undead and Necromancy. Lord of Secrets.
