@@ -1,4 +1,4 @@
-# Geography
+# Overview
 Thalamore is bustling city located built on an ait in Serpent's Embrace, where the Six Rivers meet. Emberflow brings dwarven metalworks from the Fire Mountains far to the northeast, while Ironvein connects Thalamore to the finest quaries in the north. The Wildgrove and Leafsong rivers wind their way through the Emerald Canopy and Moonlit Thicket, brining agricultural goods, medecinal herbs, alchemic ingredients and more. These four rivers meet just north of Thalamore. South of Thalamore, the conjoined rivers split into the Adelphis rivers that bring goods to the rest of the civilized world.
 
 Not only is Thalamore central to trade routes for other cities, but it is also the source of one of the most valuable commodities in Freydal: aether shards. To the west of Serpent's embrace lies Pelor's Judgement. It is a vast desert of rolling dunes that extends from the boundary of Serpent's embrace to where current maps end. Deep in Pelor's Judgement lies the Glass Ocean, where an advanced civilization once stood. Legends tell of towers built of crystal as well as vast networks of interconnected communities underground. However, their misuse of aether aroused Pelor's fury who sent a searing ray upon the city. Furthermore, he cursed the land, bringing drought and heat which created the deserts we know today. All that is left of the ancient civilization is the Glass Sea, aether shards scattered across Pelor's Judgement, and surviving crystaline caverns deep beneath the sand, where only the most adventurous (or foolish) dare to delve.
@@ -19,32 +19,32 @@ Thalamore is governed by a congress of six houses. The founding houses of Thalam
 
 The six houses work together... or against each other... to draft legislation, determine taxes, govern the courts, defensive forces, forgein relationships, and more.
 
-# The Six Houses
+## The Six Houses
 
-## House of Pelor
+### House of Pelor
 Arch Cleric Valen Lucius represents the interests of the Church of Pelor, and thus, Pelor himself. As one of the three founding houses, Valen's vote counts twice. A constant voice of virtue and justice in the congress, Valen is sometimes preceived as legalistic and too resistant to change. However, Pelor's Judgement is a constant reminder of the necessity of keeping in Pelor's good graces.
 
-## House of Melora
+### House of Melora
 Priestess Aisling, like many before her, hails from the Emerald Canopy. The House of Melora has always stood for the sanctity of the jungles to the west of Thalamore. They often stand as a balancing power juxtaposed to the Erathis and Mercantile Houses desire for limitless expansion. In addition, Priestess Aisling has come to the conclusion that Pelor's Judgement can only pass with the expansion of the Emeral Canopy into the waste lands. 
 
 Bolder memebers of Melora might proclaim "Pelor brought judgement, Melora brings redemption," but such a slogan would never grace Aisling's lips. This stance, whether expressed bluntly subtly, makes the House of Pelor uneasy at best. Valen is open to the possiblity of such a redemption - so long as it is confirmed by Pelor. Since there has been no word from Pelor's chief prophets, Valen is retisent to entertain outright efforts to extend influence into the wastes. Melora also gets two votes in the Congress of Houses.
 
-## House of Erathis
+### House of Erathis
 
 Speaker Aiko Matsumoto represents the House of Erathis. It was the House of Erathis who drafted Thalamore's initial constitution and founded the Congress of Houses.
 They also were the first to suggest the inclusion of additional houses, and still produce the bulk of Thalamore's final written legislation. Erathis operates differently from the other houses. The house is run by 12 representatives who discuss and vote amongst themselves on each issue. The speaker serves on the board of representatives as moderator, but has no vote of her own. In formal meetings of the Congress of Houses, she articulates the decisions of the board of representatives and casts a vote in keeping with their majority vote. 
 
 Other houses are often vexed by how long Erathis can take to come to a decision and ardent refusal of the Speaker to assume power on what other houses consider minor affairs. Erathis' desire to forward civilization sometimes brings them into conflict with the House of Melora on subjects like the expansion of Thalamore into the Emerald Canopy or other similar ecological disputes.
 
-## House of Arcana
+### House of Arcana
 
 The first house to be allowed to join the founding memebers, the House of Arcana handles the training of many of the city's mages and are the chief researchers and regulators of the use of aether and aether shards in Thalamore. Lead by Ellywick Nightshade, they are a highly secretive house with respect to the secrets of aether technology. And, most other things. However, the other Houses give them a pass as aether shards have quickly become the lifeblood of Thalamore.
 
-## House of Mercantile
+### House of Mercantile
 
 Perrin Silverthread heads out the House of Mercantile. The advent of mundane use of aether shards has upset the balance of power between the House of Arcana and the merchants. Arcana may regulate the use of aether, but it's the House of Mercantile who represent trade and have been granted a lot of leeway in managing matters of trade. Which includes the sale and distribution of aether shards. The relationship between Arcana and Mercantile can be complex. They are both symbiotic and competitive. Pelor save the house who gets caught up in a nasty dispute between the two.
 
-## House of Lockwood
+### House of Lockwood
 
 The Lockwood family's history goes back to the founding of Thalamore. They have built and consolidated power and influence from generation to generation. This has not been necessarily good or bad. Each Patriarch rules in accordance to his own values or principals. Some Patriarchs have been champions of the poor, pushing for reforms and advancing education. Others have selfishly looked to stuff their coffers at the expense of the other Houses and citizens of Thalamore. 
 
