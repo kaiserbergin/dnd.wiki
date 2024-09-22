@@ -15,11 +15,11 @@ At every market in Thalamore, you can buy shardweave made of magically attuned m
 
 # Government
 
-Thalamore is governed by a congress of six houses. The founding houses of Thalamore are actually religious houses dedicated to Pelor, Erathis, and Melora. They represent the most respected dietes of the city who embody justice, civilazation, and nature, respectively. These values are interwoven into the very fabric of Thalamore, although they are not always harmonious.
+Thalamore is governed by a congress of eight houses. The founding houses of Thalamore are actually religious houses dedicated to Pelor, Erathis, and Melora. They represent the most respected dietes of the city who embody justice, civilazation, and nature, respectively. These values are interwoven into the very fabric of Thalamore, although they are not always harmonious.
 
-The six houses work together... or against each other... to draft legislation, determine taxes, govern the courts, defensive forces, forgein relationships, and more.
+The eight houses work together... or against each other... to draft legislation, determine taxes, govern the courts, defensive forces, forgein relationships, and more.
 
-## The Six Houses
+## The Eight Houses
 
 ### House of Pelor
 Arch Cleric Valen Lucius represents the interests of the Church of Pelor, and thus, Pelor himself. As one of the three founding houses, Valen's vote counts twice. A constant voice of virtue and justice in the congress, Valen is sometimes preceived as legalistic and too resistant to change. However, Pelor's Judgement is a constant reminder of the necessity of keeping in Pelor's good graces.
@@ -40,15 +40,28 @@ Other houses are often vexed by how long Erathis can take to come to a decision 
 
 The first house to be allowed to join the founding memebers, the House of Arcana handles the training of many of the city's mages and are the chief researchers and regulators of the use of aether and aether shards in Thalamore. Lead by Ellywick Nightshade, they are a highly secretive house with respect to the secrets of aether technology. And, most other things. However, the other Houses give them a pass as aether shards have quickly become the lifeblood of Thalamore.
 
-### House of Mercantile
+### House of Bekele
 
-Perrin Silverthread heads out the House of Mercantile. The advent of mundane use of aether shards has upset the balance of power between the House of Arcana and the merchants. Arcana may regulate the use of aether, but it's the House of Mercantile who represent trade and have been granted a lot of leeway in managing matters of trade. Which includes the sale and distribution of aether shards. The relationship between Arcana and Mercantile can be complex. They are both symbiotic and competitive. Pelor save the house who gets caught up in a nasty dispute between the two.
+Lulit Tsegaye heads out the House of Bekele, which traditionally represents the interestes of Thalamore's merchants. The advent of mundane use of aether shards has upset the balance of power between the House of Arcana and Bekele. Arcana may regulate the use of aether, but it's Bekele who represents trade and has been granted a lot of leeway in managing matters of trade. Which includes the sale and distribution of aether shards. The relationship between Arcana and Bekelee can be complex. They are symbiotic and competitive. Pelor save the house who gets caught up in a nasty dispute between the two.
 
-### House of Lockwood
+### House of Desai
 
-The Lockwood family's history goes back to the founding of Thalamore. They have built and consolidated power and influence from generation to generation. This has not been necessarily good or bad. Each Patriarch rules in accordance to his own values or principals. Some Patriarchs have been champions of the poor, pushing for reforms and advancing education. Others have selfishly looked to stuff their coffers at the expense of the other Houses and citizens of Thalamore. 
+The Desai family's history goes back to the founding of Thalamore. They have built and consolidated power and influence from generation to generation. This has not been necessarily good or bad. Each Patriarch rules in accordance to his own values or principals. Some Patriarchs have been champions of the poor, pushing for reforms and advancing education. Others have selfishly looked to stuff their coffers at the expense of the other Houses and citizens of Thalamore. 
 
 The previous Patriarch Kiran Desai, who ruled for one hundred twenty-seven years, is viewed as a mixed bag. Early in his rule, he campaigned for expanding freedoms of citizens by pressing for legislation to gaurantee free speech and more. However, his last twenty years are not viewed as favorably by many, at least not publicly. Using a loophole in the legal system, he was able to allow an "embassy" of Vecna in the city. Temples and priests of Vecna have always been strictly forbidden, but the Embassy of Vecna only allows _representatives_ of Vecna to express Vecna's desires. In practice, Vecna deals in secrets. The powerful often need to keep and buy secrets, and the desperate often wish to conceal them. The Vecnan Embassy deals in the keeping and selling of secrets, among other things.
 
-Kiran passed away eight months ago, and Rohan Desai has taken his place, after a six month mourning period. With his reign as Patriarch just beginning, the direction of Lockwood's policies is unknown.
+Kiran passed away eight months ago, and Rohan Desai has taken his place, after a six month mourning period. With his reign as Patriarch just beginning, the direction of Desai's policies is unknown.
 
+### House of Ironhand
+
+Thrain Ironhand leads his house, primarily formed from an extended "family" of craftsman. Thrain is a direct descendent of the founder of the house, but this is not always the case. The title of Ironhand is bestowed upon whomever the craftsman elect as their representative to the council.
+
+Ironhand is mainly concerned with the furthering of worker's rights and well being within Thalamore. Stonecraftsman, blacksmiths, carpenters, and even farmers have all unionized under Ironhand. This gives them considerable bargaining power that acts as a crucial balance to the Merchant's profeteering nature.
+
+### House of Enlightenment
+
+The House of Enlightenment the newest house and represents a growing group of  influential intellectuals within Thalamore. Comprising mostly of historians, sages, and scientists, the house has it's formational roots in Thalamores' scholarium. Although most of Thalamore respects their contributions to science and economics, they are the house most often accused of being out of touch with the common people. The rigorous academic qualifications to have a voice in this House don't do that reputation any favors. 
+
+The hosue is currently lead by Dr. Heinrich Schafer who is working hard to win favor across Thalamore's diverse demographics. Although he has not formally removed the academic qualifications, he has bestowed academic titles based on achievements for well-loved authors and bards in Thalamore, thus expanding the scope of who has a voice in the house and winning influence where the house lacks it the most.
+
+However, all that hard work can't overcome one of the biggest chasms between the house and the vast majority of citizens of Thalamore. A sizeable minority of members reject the existence of gods. The common people and founding houses all interact with the gods of Freydal on a regular basis. The assertion that the gods do not exist seems ludicrous at best to most of Thalamore. And Freydal.
