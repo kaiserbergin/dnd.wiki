@@ -1,1 +1,1 @@
-Welcome to the dnd wiki!
+Welcome to the DnD wiki for our games! Our campaign will take place in Thalamore. Check out the page for information on it's geography, economics, and politics. Also, we have homebrew rules around spell casting and character creation you'll want to check out. Have fun!
