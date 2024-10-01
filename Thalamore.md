@@ -1,4 +1,9 @@
+<p align="center">
+    <img src="./images/maps/thalamore-regional.jpg" width="1000">
+</p>
+
 # Overview
+
 Thalamore is bustling city located built on an ait in Serpent's Embrace, where the Six Rivers meet. Emberflow brings dwarven metalworks from the Fire Mountains far to the northeast, while Ironvein connects Thalamore to the finest quaries in the north. The Wildgrove and Leafsong rivers wind their way through the Emerald Canopy and Moonlit Thicket, brining agricultural goods, medecinal herbs, alchemic ingredients and more. These four rivers meet just north of Thalamore. South of Thalamore, the conjoined rivers split into the Adelphis rivers that bring goods to the rest of the civilized world.
 
 Not only is Thalamore central to trade routes for other cities, but it is also the source of one of the most valuable commodities in Freydal: aether shards. To the west of Serpent's embrace lies Pelor's Judgement. It is a vast desert of rolling dunes that extends from the boundary of Serpent's embrace to where current maps end. Deep in Pelor's Judgement lies the Glass Ocean, where an advanced civilization once stood. Legends tell of towers built of crystal as well as vast networks of interconnected communities underground. However, their misuse of aether aroused Pelor's fury who sent a searing ray upon the city. Furthermore, he cursed the land, bringing drought and heat which created the deserts we know today. All that is left of the ancient civilization is the Glass Sea, aether shards scattered across Pelor's Judgement, and surviving crystaline caverns deep beneath the sand, where only the most adventurous (or foolish) dare to delve.
